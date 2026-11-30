@@ -19,8 +19,8 @@ export function HeroSection({ banner }: { banner?: Hero }) {
           <div className="reveal">
             {banner?.title && (<h1 className="eyebrow">{banner?.title}</h1>)}
           </div>
-          <h1 className="heading-display text-[clamp(2.7rem,6.6vw,5.4rem)] mt-[18px] reveal delay-1 [&_i]:italic [&_i]:text-palm-2 " dangerouslySetInnerHTML={{ __html: banner?.subtitle ?? "" }} />
-          {banner?.content &&(<div className="lead mt-[22px] reveal delay-2" dangerouslySetInnerHTML={{ __html: banner?.content ?? "" }} />)}
+          <h2 className="heading-display text-[clamp(2.7rem,6.6vw,5.4rem)] mt-[18px] reveal delay-1 [&_i]:italic [&_i]:text-palm-2 " dangerouslySetInnerHTML={{ __html: banner?.subtitle ?? "" }} />
+          {banner?.content && (<div className="lead mt-[22px] reveal delay-2" dangerouslySetInnerHTML={{ __html: banner?.content ?? "" }} />)}
           <div className="flex flex-wrap gap-3 mt-8 reveal delay-3">
             <a className="btn btn-orange" href="/contact">
               Book a Free Site Visit
@@ -29,7 +29,7 @@ export function HeroSection({ banner }: { banner?: Hero }) {
               Our services
             </a>
           </div>
-           {banner?.detail && banner.detail.length > 0 && (<div className="flex flex-wrap gap-x-[22px] gap-y-[10px] mt-10 pt-[22px] border-t border-line font-mono text-[0.78rem] text-ink-2 tracking-[0.04em] reveal delay-4">
+          {banner?.detail && banner.detail.length > 0 && (<div className="flex flex-wrap gap-x-[22px] gap-y-[10px] mt-10 pt-[22px] border-t border-line font-mono text-[0.78rem] text-ink-2 tracking-[0.04em] reveal delay-4">
             {banner?.detail.map((stat, idx) => (
               <span key={idx} className="flex items-center gap-2">
                 <i className="w-2 h-2 rounded-full bg-leaf inline-block"></i>
