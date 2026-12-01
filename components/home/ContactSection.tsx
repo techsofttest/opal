@@ -54,7 +54,7 @@ Please contact me to arrange a site visit.`;
 
   try {
     const response = await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL}/send`,
+      "/api/send",
       {
         method: "POST",
         headers: {
