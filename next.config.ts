@@ -19,6 +19,16 @@ const nextConfig: NextConfig = {
         hostname: "techsoftwebsolutions.com",
         pathname: "/techsoft/demo/opal/public/upload/**",
       },
+      {
+        protocol: "https",
+        hostname: "admin.opallandscaping.com",
+        pathname: "/upload/**",
+      },
+      {
+        protocol: "https",
+        hostname: "opallandscaping.com",
+        pathname: "/upload/**",
+      },
     ],
   },
   turbopack: {
