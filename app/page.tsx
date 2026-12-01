@@ -159,7 +159,7 @@ export default async function Home() {
         {data?.service &&<ServicesSection service={data?.service ?? []}/>}
         {data?.project &&<WorkSection project={data?.project ?? []} />}
         <ProcessSection work={data?.work}/>
-        {data?.cli && data?.client &&<SectorsSection cli={data?.cli} client={data?.client}/>}
+        {data?.cli && data?.client &&(<SectorsSection cli={data?.cli} client={data?.client}/>)}
         <GroupSection grp={data?.grp} />
         {data?.blog &&<BlogSection blog={data?.blog ?? []}/>}
         {data?.faq &&<FaqSection  faq={data?.faq ?? []} />}

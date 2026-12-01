@@ -11,28 +11,6 @@ export interface WorkSection {
   }[];
 }
 export function ProcessSection ({work}:{work?:WorkSection}) {
-  const steps = [
-    {
-      num: "01 · SURVEY",
-      title: "Site visit",
-      desc: "We measure the site, test soil and water supply, and agree your budget and timeline.",
-    },
-    {
-      num: "02 · DESIGN",
-      title: "Plan & approvals",
-      desc: "Concept, drawings and planting plan, plus any community or authority approvals needed.",
-    },
-    {
-      num: "03 · BUILD",
-      title: "Construction",
-      desc: "Our own crews and equipment deliver to a weekly work programme with HSE controls on site.",
-    },
-    {
-      num: "04 · CARE",
-      title: "Maintenance",
-      desc: "Handover into a maintenance plan so the landscape matures instead of declining.",
-    },
-  ];
 
   return (
     <section className="py-[clamp(64px,9vw,120px)] bg-palm text-on-palm">
@@ -49,7 +27,7 @@ export function ProcessSection ({work}:{work?:WorkSection}) {
           <div className="h-[3px] w-full rounded-full animated-process-line" />
         </div>
 
-        <div className="grid grid-cols-4 max-[860px]:grid-cols-2 max-[480px]:grid-cols-1 gap-0 max-[860px]:gap-x-5 max-[860px]:gap-y-3">
+         {work?.detail && work.detail.length > 0 && (<div className="grid grid-cols-4 max-[860px]:grid-cols-2 max-[480px]:grid-cols-1 gap-0 max-[860px]:gap-x-5 max-[860px]:gap-y-3">
           {work?.detail.map((s, idx) => (
             <div
               key={idx}
@@ -64,7 +42,7 @@ export function ProcessSection ({work}:{work?:WorkSection}) {
               <div className="text-on-palm-2 text-[0.96rem]" dangerouslySetInnerHTML={{__html:s.description}} />
             </div>
           ))}
-        </div>
+        </div>)}
       </ScrollReveal>
     </section>
   );
