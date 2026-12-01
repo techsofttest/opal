@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import "./globals.css";
 import {LayoutProvider} from "@/context/LayoutContext";
 export const dynamic = "force-dynamic";
@@ -42,6 +43,17 @@ export default function RootLayout({
         <link rel="preload" as="image" href="/founder/founder.jpeg" />
       </head>
       <body>
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MP8X7F62"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-manager" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
         <LayoutProvider>{children}</LayoutProvider>
       </body>
     </html>
