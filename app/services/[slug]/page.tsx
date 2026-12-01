@@ -75,6 +75,7 @@ export async function generateMetadata({
     title: data.seo.meta_title || `${data.hero.title} | Opal Landscaping`,
     description: data.seo.meta_desc || undefined,
     keywords: data.seo.meta_key || undefined,
+    alternates: { canonical: `/services/${slug}` },
   };
 }
 

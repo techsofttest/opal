@@ -103,6 +103,7 @@ export async function generateMetadata({
       title: data.seo?.meta_title || data.hero.title,
       description: data.seo?.meta_desc || data.hero.desc,
       keywords: data.seo?.meta_key || "",
+      alternates: { canonical: `/blogs/${slug}` },
       openGraph: {
         title: data.seo?.meta_title || data.hero.title,
         description: data.seo?.meta_desc || data.hero.desc,

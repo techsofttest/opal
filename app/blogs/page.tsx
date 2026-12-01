@@ -53,6 +53,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: data?.seo?.meta_title ?? "Home",
       description: data?.seo?.meta_desc ?? "",
       keywords: data?.seo?.meta_key ?? "",
+      alternates: { canonical: "/blogs" },
     };
   } catch (error) {
     return {
