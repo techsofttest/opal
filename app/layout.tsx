@@ -12,7 +12,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_API_URL || "https://opallandscaping.com"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://opallandscaping.com"
   ),
   title: "Opal Landscaping",
   description:
