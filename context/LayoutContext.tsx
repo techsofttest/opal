@@ -20,7 +20,7 @@ interface Contact {
   address: string | null;
   map: string | null;
 }
-interface LayoutResponse {
+export interface LayoutResponse {
   contact: Contact | null;
   address2:string | null;
   service:{
@@ -40,11 +40,19 @@ const LayoutContext = createContext<LayoutContextType>({
   loading: true,
 });
 
-export function LayoutProvider({ children }: { children: ReactNode }) {
-  const [layoutData, setLayoutData] = useState<LayoutResponse | null>(null);
-  const [loading, setLoading] = useState(true);
+export function LayoutProvider({
+  children,
+  initialData = null,
+}: {
+  children: ReactNode;
+  initialData?: LayoutResponse | null;
+}) {
+  const [layoutData, setLayoutData] = useState<LayoutResponse | null>(initialData);
+  const [loading, setLoading] = useState(!initialData);
 
   useEffect(() => {
+    if (initialData) return;
+
     const baseUrl =
       process.env.NEXT_PUBLIC_API_URL || "/api";
 
@@ -67,7 +75,7 @@ export function LayoutProvider({ children }: { children: ReactNode }) {
         console.error("Layout Fetch Error:", error);
         setLoading(false);
       });
-  }, []);
+  }, [initialData]);
 
   return (
     <LayoutContext.Provider value={{ layoutData, loading }}>
