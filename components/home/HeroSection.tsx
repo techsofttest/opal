@@ -19,7 +19,7 @@ export function HeroSection({ banner }: { banner?: Hero }) {
           <div className="reveal">
             {banner?.title && (<h1 className="eyebrow">{banner?.title}</h1>)}
           </div>
-          <h2 className="heading-display font-['Caladea',serif] text-[clamp(2.7rem,6.6vw,5.4rem)] mt-[18px] reveal delay-1 [&_i]:italic [&_i]:text-palm-2 " dangerouslySetInnerHTML={{ __html: banner?.subtitle ?? "" }} />
+          <h2 className="heading-display font-['Poppins',sans-serif] text-[clamp(2.7rem,6.6vw,5.4rem)] mt-[18px] reveal delay-1 [&_i]:italic [&_i]:text-palm-2 " dangerouslySetInnerHTML={{ __html: banner?.subtitle ?? "" }} />
           {banner?.content && (<div className="lead mt-[22px] reveal delay-2" dangerouslySetInnerHTML={{ __html: banner?.content ?? "" }} />)}
           <div className="flex flex-wrap gap-3 mt-8 reveal delay-3">
             <a className="btn btn-orange" href="/contact">
