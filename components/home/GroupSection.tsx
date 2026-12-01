@@ -12,48 +12,6 @@ export interface Section {
   }[];
 }
 export function GroupSection ({grp}:{grp?:Section}){
-  const entities = [
-    {
-      name: "Opal Landscaping LLC",
-      desc: "Flagship · Landscaping, pools & maintenance · Dubai",
-      isMain: true,
-    },
-    {
-      name: "Opal Flora Plants & Flowers Trading",
-      desc: "Nursery and plant supply · Northern Emirates",
-      isMain: false,
-    },
-    {
-      name: "Opal Care Technical Services",
-      desc: "Technical and facility services · UAE",
-      isMain: false,
-    },
-    {
-      name: "Opal Global Trading",
-      desc: "Cocopeat and agri-export · Kanhangad, Kerala",
-      isMain: false,
-    },
-    {
-      name: "RC Farms",
-      desc: "Agriculture · India",
-      isMain: false,
-    },
-    {
-      name: "RC Global Solutions LLP",
-      desc: "Accounts, design, BOQ and back-office support · Kerala",
-      isMain: false,
-    },
-    {
-      name: "RC Mart",
-      desc: "Supermarket · Kerala",
-      isMain: false,
-    },
-    {
-      name: "RC Café & Restaurant",
-      desc: "Hospitality · Kerala",
-      isMain: false,
-    },
-  ];
 
   return (
     <section id="group" className="bg-sand py-[clamp(64px,9vw,120px)]">
@@ -67,7 +25,7 @@ export function GroupSection ({grp}:{grp?:Section}){
         <div className="lead mt-[18px] reveal delay-2" dangerouslySetInnerHTML={{__html:grp?.content ?? ""}} />
 
         {/* Grid with crisp divider lines matching original design */}
-        <div className="mt-11 border border-line rounded-[4px] overflow-hidden shadow-sm reveal delay-2">
+         {grp?.detail && grp.detail.length > 0 && (<div className="mt-11 border border-line rounded-[4px] overflow-hidden shadow-sm reveal delay-2">
           <div className="grid grid-cols-4 max-[860px]:grid-cols-2 max-[480px]:grid-cols-1 bg-line gap-[1px]">
             {grp?.detail.map((ent, idx) => (
               <div
@@ -87,7 +45,7 @@ export function GroupSection ({grp}:{grp?:Section}){
               </div>
             ))}
           </div>
-        </div>
+        </div>)}
       </ScrollReveal>
     </section>
   );
