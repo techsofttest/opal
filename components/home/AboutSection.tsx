@@ -9,7 +9,7 @@ export function AboutSection ({about}:{about:any}){
           <div className="reveal">
             <Eyebrow>{about?.title}</Eyebrow>
           </div>
-          <h2 className="heading-display text-[clamp(2rem,4.2vw,3.2rem)] mt-[14px] reveal delay-1" dangerouslySetInnerHTML={{__html:about?.subtitle ?? ""}} />
+          <h2 className="heading-display font-['Poppins',sans-serif] text-[clamp(2rem,4.2vw,3.2rem)] mt-[14px] reveal delay-1" dangerouslySetInnerHTML={{__html:about?.subtitle ?? ""}} />
           {about?.detail?.[0].description && (<div className="mt-7 p-[22px_24px] bg-sand rounded-[4px] grid gap-[6px] reveal delay-2">
             <div className=" [&_blockquote_p]:font-display [&_blockquote_p]:text-[1.3rem] [&_blockquote_p]:leading-[1.3] [&_blockquote_p]:text-ink
             [&_blockquote_p_strong]:font-mono [&_blockquote_p_strong]:text-[0.75rem] [&_blockquote_p_strong]:tracking-[0.08em] [&_blockquote_p_strong]:text-palm-2 [&_blockquote_p_strong]:uppercase [&_blockquote_p_strong]:font-medium
