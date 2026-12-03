@@ -52,7 +52,6 @@ Details: ${formData.msg.trim() || "-"}
 
 Please contact me to arrange a site visit.`;
 
-const baseUrl = process.env.NEXT_PUBLIC_API_URL;
   try {
     const response = await fetch(
        "/api/send",
