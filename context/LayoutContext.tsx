@@ -7,6 +7,7 @@ import React, {
   useEffect,
   ReactNode
 } from "react";
+export const dynamic = "force-dynamic";
 
 interface Contact {
   phone: string | null;

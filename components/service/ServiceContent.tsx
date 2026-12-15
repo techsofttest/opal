@@ -14,7 +14,9 @@ export const ServiceContent = ({ post }: { post: string }) => {
             [&_h4:has(+_ul)]:bg-sand [&_h4:has(+_ul)]:font-mono [&_h4:has(+_ul)]:text-[0.75rem] [&_h4:has(+_ul)]:uppercase [&_h4:has(+_ul)]:tracking-wider [&_h4:has(+_ul)]:text-palm [&_h4:has(+_ul)]:font-bold [&_h4:has(+_ul)]:px-6 [&_h4:has(+_ul)]:pt-6 [&_h4:has(+_ul)]:pb-3 [&_h4:has(+_ul)]:mb-0
             [&_h4+ul]:bg-sand [&_h4+ul]:px-6 [&_h4+ul]:pt-2 [&_h4+ul]:pb-6 [&_h4+ul]:m-0 [&_h4+ul]:list-none [&_h4+ul]:rounded-b-[8px]
             [&_ul]:space-y-2.5 [&_li]:flex [&_li]:items-start [&_li]:gap-2.5 [&_li]:text-[0.93rem] [&_li]:text-ink
-            [&_li]:before:content-['✓'] [&_li]:before:text-leaf [&_li]:before:font-bold [&_li]:before:shrink-0
+            [&_li]:before:content-['✓'] [&_li]:before:text-leaf [&_li]:before:font-bold [&_li]:before:shrink-0 [&_hr]:my-8 [&_hr]:border-[#171715]/15
+            [&_figure]:my-8 [&_figure]:overflow-hidden [&_figure]:bg-[#e9e3d7] [&>a]:text-[#a43a32] [&>a]:underline [&>a]:underline-offset-4  [&_figure_img]:h-auto [&_figure_img]:w-full [&_figure_img]:object-cover
+                
           "
           dangerouslySetInnerHTML={{ __html: post }}
         />
