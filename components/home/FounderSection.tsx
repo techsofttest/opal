@@ -41,7 +41,8 @@ export function FounderSection ({founder}:{founder?:AboutSection}){
           <div  className="[&_blockquote]:mt-7 [&_blockquote]:p-[22px_24px] [&_blockquote]:bg-paper [&_blockquote]:border [&_blockquote]:border-line [&_blockquote]:rounded-[4px] [&_blockquote]:grid [&_blockquote]:gap-[8px] [&_blockquote]:reveal [&_blockquote]:delay-2
             [&_blockquote_p]:font-display [&_blockquote_p]:text-[1.3rem] [&_blockquote_p]:leading-[1.3] [&_blockquote_p]:text-ink
             [&_blockquote_p_strong]:font-mono [&_blockquote_p_strong]:text-[0.75rem] [&_blockquote_p_strong]:tracking-[0.08em] [&_blockquote_p_strong]:text-palm-2 [&_blockquote_p_strong]:uppercase [&_blockquote_p_strong]:font-medium
-            [&>p]:mt-6 [&>p]:grid [&>p]:gap-4 [&>p]:text-ink-2 [&>p]:text-[1.02rem] [&>p]:leading-relaxed [&>p]:reveal [&>p]:delay-3"
+            [&>p]:mt-6 [&>p]:grid [&>p]:gap-4 [&>p]:text-ink-2 [&>p]:text-[1.02rem] [&>p]:leading-relaxed [&>p]:reveal [&>p]:delay-3 
+            [&_figure]:my-8 [&_figure]:overflow-hidden [&_figure]:bg-[#e9e3d7] [&>a]:text-[#a43a32] [&>a]:underline [&>a]:underline-offset-4  [&_figure_img]:h-auto [&_figure_img]:w-full [&_figure_img]:object-cover"
             dangerouslySetInnerHTML={{ __html: founder?.content ?? "" }} />
           {founder?.detail && founder.detail.length > 0 && (<div className="grid grid-cols-2 max-[520px]:grid-cols-1 gap-4 mt-8 pt-6 border-t border-line font-mono text-[0.8rem] text-ink-2 reveal delay-4">
             {founder?.detail.map((d,idx)=>(

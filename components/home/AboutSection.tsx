@@ -17,7 +17,8 @@ export function AboutSection ({about}:{about:any}){
           </div>)}
         </div>
         <div className="min-w-0 grid gap-[18px] text-ink-2">
-          <div className="[&_strong]:text-[1.2rem] text-ink reveal delay-1" dangerouslySetInnerHTML={{__html:about?.content ?? ""}} />
+          <div className="[&_strong]:text-[1.2rem] [&_p]:text-ink [&_p]:reveal [&_p]:delay-1 
+            [&_figure]:my-8 [&_figure]:overflow-hidden [&_figure]:bg-[#e9e3d7] [&>a]:text-[#a43a32] [&>a]:underline [&>a]:underline-offset-4  [&_figure_img]:h-auto [&_figure_img]:w-full [&_figure_img]:object-cover" dangerouslySetInnerHTML={{__html:about?.content ?? ""}} />
         </div>
       </ScrollReveal>
     </section>
